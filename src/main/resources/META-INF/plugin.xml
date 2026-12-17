@@ -1,0 +1,30 @@
+<idea-plugin>
+  <id>com.graphitemonochrome.theme</id>
+  <name>Graphite Monochrome</name>
+  <version>0.1.0</version>
+  <vendor>Graphite Monochrome</vendor>
+
+  <description><![CDATA[
+    A monochrome dark theme for Android Studio and other IntelliJ-based IDEs.
+
+    Graphite Monochrome keeps a clean, calm dark UI while using
+    a graphite palette. Errors, warnings, success states, and info messages use
+    distinct colors so they are easy to tell apart without breaking the overall
+    monochrome design.
+  ]]></description>
+
+  <change-notes><![CDATA[
+    <ul>
+      <li>0.1.0 - Initial release with the Graphite Monochrome UI theme and editor color scheme.</li>
+    </ul>
+  ]]></change-notes>
+
+  <!-- Compatible with Android Studio / IntelliJ Platform 2024.3+ (build 243+) -->
+  <idea-version since-build="243"/>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="422a62fd-9dfb-4f78-a94e-4d6a63779977" path="/themes/graphite-monochrome.theme.json"/>
+  </extensions>
+</idea-plugin>
