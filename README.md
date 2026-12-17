@@ -6,6 +6,8 @@ Graphite Monochrome keeps a clean, calm dark interface and recolors it with a gr
 
 ## Preview
 
+![Graphite Monochrome screenshot](assets/screenshot.png)
+
 - Dark graphite surfaces
 - Monochrome tool windows, tabs, menus, and editor background
 - Red errors, amber warnings, green success, and blue info
@@ -127,6 +129,7 @@ graphite-monochrome-theme/
 ├── gradlew
 ├── gradlew.bat
 ├── gradle/wrapper/
+├── assets/screenshot.png
 ├── README.md
 ├── LICENSE
 └── src/main/resources/
